@@ -1,0 +1,23 @@
+# data (raw is large + shouldn't be versioned; interim/processed are derived)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# models (large binary artifacts — regenerate via src/models/*.py)
+models/*.pkl
+
+# python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# streamlit
+.streamlit/
+
+# os
+.DS_Store
